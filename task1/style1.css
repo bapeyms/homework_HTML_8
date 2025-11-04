@@ -1,0 +1,17 @@
+table{
+   border-spacing: 0px;
+   border-collapse: collapse; 
+   caption-side: bottom;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+td, th{
+    padding:  0.5em 1em 0.5em 1em;
+    text-align: center;
+}
+.firstrow, .firstcol{
+    background-color:rgb(187, 223, 235);
+    font-weight: bold;
+}
+.greyback{
+    background-color:rgb(236, 232, 232);
+}
